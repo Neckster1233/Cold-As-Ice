@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b0c4d2e8-8b2e-471e-9d93-b16b75f637df" name="Changes" comment="" />
+    <list default="true" id="b0c4d2e8-8b2e-471e-9d93-b16b75f637df" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Cold As Ice/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Cold As Ice/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/FishingHole.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/FishingHole.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Igloo.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Data/Igloo.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Gameplay.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Gameplay.unity" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,9 +21,11 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Debug/ClickDebugger.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/BuildMenuUI.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/BuildingButtonUI.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/HealthUI.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/HotbarUI.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/UI/MainMenuUI.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Volume/VolumeSettings.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -113,6 +122,12 @@
       <workItem from="1787410538630" duration="12035000" />
       <workItem from="1787441305814" duration="923000" />
       <workItem from="1787509081214" duration="6542000" />
+      <workItem from="1787536116018" duration="387000" />
+      <workItem from="1787536557503" duration="510000" />
+      <workItem from="1787537081823" duration="151000" />
+      <workItem from="1787537298678" duration="473000" />
+      <workItem from="1787537824330" duration="1109000" />
+      <workItem from="1787604525313" duration="8502000" />
     </task>
     <servers />
   </component>
